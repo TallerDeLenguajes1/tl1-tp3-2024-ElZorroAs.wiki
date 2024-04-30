@@ -1,8 +1,8 @@
-Respuestas ejercicio 6
-¿Qué es una wiki?
+# Respuestas ejercicio 6
+## ¿Qué es una wiki?
 Una wiki es una plataforma virtual que permite la construcción de contenidos de manera colaborativa. Los usuarios pueden crear, modificar, corregir o eliminar los contenidos compartidos de forma rápida, sencilla e intuitiva.
 
-¿Para que suele usarse?
+## ¿Para que suele usarse?
 Las wikis se utilizan comúnmente para:
 
 Compartir información detallada sobre un proyecto.
